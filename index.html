@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Chitkara Grocery Store</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">CGS</h1>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#categories">Categories</a></li>
+        <li><a href="#packages">Packages</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="register.html">Register</a></li>
+      </ul>
+      <div class="cart-icon" onclick="window.location.href='cart.html'">
+        <span id="cart-count">0</span>
+        🛒
+      </div>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <h2>Order Your Daily Groceries</h2>
+    <p>#FreeDelivery</p>
+    <input type="text" id="searchInput" placeholder="Search for products..." />
+    <button onclick="searchProduct()">Search</button>
+  </section>
+
+  <section class="products" id="categories">
+    <div class="product" data-name="Apple">
+      <h3>Apple</h3>
+      <p>₹100/kg</p>
+      <button onclick="addToCart('Apple')">Add to Cart</button>
+    </div>
+    <div class="product" data-name="Banana">
+      <h3>Banana</h3>
+      <p>₹40/dozen</p>
+      <button onclick="addToCart('Banana')">Add to Cart</button>
+    </div>
+    <div class="product" data-name="Milk">
+      <h3>Milk</h3>
+      <p>₹60/litre</p>
+      <button onclick="addToCart('Milk')">Add to Cart</button>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Chitkara Grocery Store. All rights reserved.</p>
+  </footer>
+</body>
+</html>
